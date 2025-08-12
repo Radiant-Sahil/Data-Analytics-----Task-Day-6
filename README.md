@@ -1,1 +1,12 @@
-# Data-Analytics-----Task-Day-6
+# Task6_Elevate_Labs
+Sales Trend Analysis Using Aggregations
+
+The repository includes sql script and screenshots.
+
+The SQL queries are as follows: 
+
+-- QUERY TO GET ALL THE DATA FROM THE TABLE
+-- QUERY TO EXTRACT MONTH FROM DATE
+-- QUERY TO GET TOTAL REVENUE LIMITING TO SPECIFIC PERIODS, ORDERED IN DESCENDING ORDER FOR THE TOP 3 MONTHS
+-- QUERY TO GET TRANSACTION COUNT FOR EACH PRODUCT CATEGORY 
+-- REVENUE BY PRODUCT CATEGORY PER MONTH:
